@@ -67,7 +67,6 @@ Key findings:
 
 - `Manav___Justin_Predicting_Grape_Ripeness.ipynb` — the full analysis notebook (Google Colab)
 - `Predicting_Grape_Ripeness_Presentation.pptx` — presentation slides
-- `Presentation_Script.pdf` — timed speaking script
 
 ## How to run
 
